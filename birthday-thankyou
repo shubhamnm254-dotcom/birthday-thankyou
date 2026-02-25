@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Shubham's Birthday Thank You 🎂</title>
+<style>
+body{
+margin:0;
+padding:0;
+font-family:'Segoe UI',sans-serif;
+height:100vh;
+display:flex;
+justify-content:center;
+align-items:center;
+background:linear-gradient(-45deg,#ff9a9e,#fad0c4,#fbc2eb,#a18cd1);
+background-size:400% 400%;
+animation:gradientBG 10s ease infinite;
+overflow:hidden;
+text-align:center;
+}
+@keyframes gradientBG{
+0%{background-position:0% 50%;}
+50%{background-position:100% 50%;}
+100%{background-position:0% 50%;}
+}
+.container{
+background:white;
+padding:40px;
+border-radius:20px;
+box-shadow:0 10px 30px rgba(0,0,0,0.2);
+z-index:2;
+}
+.name{
+font-size:60px;
+font-weight:bold;
+color:#fff;
+text-shadow:0 0 10px #ff4da6,0 0 20px #ff4da6,0 0 30px #ff1a75;
+animation:glow 1.5s ease-in-out infinite alternate;
+margin-bottom:15px;
+}
+@keyframes glow{
+from{text-shadow:0 0 10px #ff4da6;}
+to{text-shadow:0 0 30px #ff0055;}
+}
+.cake{
+font-size:70px;
+animation:bounce 2s infinite;
+}
+@keyframes bounce{
+0%,100%{transform:translateY(0);}
+50%{transform:translateY(-15px);}
+}
+.confetti{
+position:absolute;
+width:10px;
+height:10px;
+top:-10px;
+animation:fall 5s linear infinite;
+}
+@keyframes fall{
+to{transform:translateY(110vh) rotate(360deg);}
+}
+</style>
+</head>
+<body>
+<div class="container">
+<div class="name">Shubham</div>
+<div class="cake">🎂</div>
+<h2>Thank You Everyone! 💖</h2>
+<p>Your birthday wishes truly made my day extra special! 🎉✨</p>
+<p><b>With Love & Gratitude ❤️</b></p>
+</div>
+<script>
+for(let i=0;i<60;i++){
+let c=document.createElement('div');
+c.className='confetti';
+c.style.left=Math.random()*100+'vw';
+c.style.backgroundColor='hsl('+Math.random()*360+',100%,50%)';
+c.style.animationDuration=(3+Math.random()*5)+'s';
+c.style.opacity=Math.random();
+document.body.appendChild(c);
+}
+</script>
+</body>
+</html>
